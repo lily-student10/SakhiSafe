@@ -6,16 +6,16 @@ gps:&#x20;
 #include <SoftwareSerial.h>
 #include <TinyGPS++.h>
 
-#    WIFI SETTINGS
+//    WIFI SETTINGS
 
 const char* WIFI_SSID = "YOUR_WIFI_SSID";
 const char* WIFI_PASSWORD = "YOUR_WIFI_PASSWORD";
 
- #   NTFY SETTINGS 
+//    NTFY SETTINGS 
 
 const char* NTFY_TOPIC = "YOUR_NTFY_TOPIC";
 
-#    BUTTON SETTINGS
+//    BUTTON SETTINGS
 
 const int SOS_BUTTON = D5;
 
