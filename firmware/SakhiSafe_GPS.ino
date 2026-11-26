@@ -1,5 +1,3 @@
-gps:&#x20;
-```
 #include <ESP8266WiFi.h>
 #include <ESP8266HTTPClient.h>
 #include <WiFiClientSecureBearSSL.h>
@@ -274,4 +272,4 @@ void loop() {
 
   lastButtonState = reading;
 }
-```
+
