@@ -1,0 +1,23 @@
+# Arduino build files
+*.hex
+*.elf
+*.bin
+*.map
+
+# Python cache (if supporting scripts are added)
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Credentials and secrets
+secrets.h
+credentials.h
+.env
+.env.*
